@@ -1,6 +1,10 @@
 name: jobworkflow
+on:
+    push:
+        branches:
+        - main
 jobs:
-   job1:
+    job1:
         runs-on: ubuntu-latest
         steps:
         - name: print message
